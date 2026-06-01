@@ -14,6 +14,11 @@
 This is a simple Payload Sender created in Python, that was made for the PS5 Y2JB Exploit by using the [Y2JB](https://github.com/Gezine/Y2JB) as a base.
 You can use this to send payloads and log the output from the console.  
 
+## Screenshots
+
+![Main UI](y2x.png)
+
+
 Included are a few payloads that are useful - such as P2JB, they are the latest at the time of release and they are not going to be maintained and updated on this repo.
 Download them from their respective repositories to get their latest versions.  
 
